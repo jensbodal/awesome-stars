@@ -584,6 +584,7 @@
 - [recorder](#recorder)
 - [registry](#registry)
 - [reinforcement-learning](#reinforcement-learning)
+- [remote-browser](#remote-browser)
 - [repl](#repl)
 - [repository-management](#repository-management)
 - [repository-tools](#repository-tools)
@@ -3722,6 +3723,10 @@
 ## reinforcement-learning 
 
 - [mksunny1/general-intelligence](https://github.com/mksunny1/general-intelligence) - A framework for building self-organizing, reactive knowledge systems that learn, identify, and compose patterns through structural similarity.
+
+## remote-browser 
+
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 
 ## repl 
 
