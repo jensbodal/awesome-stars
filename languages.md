@@ -257,6 +257,7 @@
 
 ## Rust 
 
+- [jdx/usage](https://github.com/jdx/usage) - A specification for CLIs
 - [Artistsyn/cortex_suite](https://github.com/Artistsyn/cortex_suite) - Local MCP servers that give coding agents a reliable project memory. quartz-ctx serves live code structure in 10 languages, cross-language calls included; cortex keeps learned patterns and traps, push
 - [smartcomputer-ai/lightspeed](https://github.com/smartcomputer-ai/lightspeed) - Deterministic agent harness for Temporal (in Rust)
 - [aubepkg/aube](https://github.com/aubepkg/aube) - A fast Node.js package manager
